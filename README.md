@@ -1,4 +1,4 @@
-<p align="center"><img src="portada.jpg" width="300" alt="Mega banco de recursos para agentes de IA"></p>
+<p align="center"><img src="banner.png" width="100%" alt="Mega banco de recursos para agentes de IA"></p>
 
 # 🎁 Mega banco de recursos para agentes de IA
 
@@ -6,7 +6,7 @@
 
 **69 prompts listos para copiar** y construir agentes de verdad: n8n, MCP, Python (LangChain, LangGraph, CrewAI, Agent Framework), RAG, calidad, seguridad, publicar, voz y proyectos completos. Gratis y en español.
 
-📄 **¿Prefieres el PDF?** [Descárgalo aquí](Mega-banco-agentes-IA.pdf) (29 páginas).
+📄 **¿Prefieres el PDF?** [Descárgalo aquí](https://drive.google.com/file/d/1qttP1dpnPoajICYc5WDxMWcaWKd2t6dJ/view) (29 páginas).
 
 ## Cómo usarlo
 
