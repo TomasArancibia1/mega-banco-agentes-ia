@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/portada.jpg" width="300" alt="Mega banco de recursos para agentes de IA"></p>
+<p align="center"><img src="portada.jpg" width="300" alt="Mega banco de recursos para agentes de IA"></p>
 
 # 🎁 Mega banco de recursos para agentes de IA
 
